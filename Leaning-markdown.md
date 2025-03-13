@@ -13,3 +13,19 @@ Welcome to the writing course
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+
+**Unordered list**
+- item
+- item
+- item
+
+*Ordered list*
+1. item
+2. item
+
+***Alighnment***
+| Left Align | Center Align | Right Align |
+| :--- | :---: | ---: |
+| Text 1 | Text 2 | Text 3 |
+| More text | Even more text | Final text |
